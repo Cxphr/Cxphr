@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200">
+<rect x="1" y="1" width="758" height="198" rx="18" fill="#101722" stroke="#303c4d" stroke-width="2"/>
+<path d="M542 30h176v140H542z M542 65h176 M542 100h176 M542 135h176 M586 30v140 M630 30v140 M674 30v140" fill="none" stroke="#223041"/>
+<path d="M542 135h44v-35h44V65h44V30" fill="none" stroke="#78b5ff" stroke-width="2"/>
+<circle cx="674" cy="30" r="4" fill="#78b5ff"/>
+<text x="46" y="125" fill="#f3f7ff" font-family="monospace" font-size="78" font-weight="700" letter-spacing="5">CXPHR</text>
+<path d="M50 151h78" stroke="#78b5ff" stroke-width="3"/>
+</svg>
